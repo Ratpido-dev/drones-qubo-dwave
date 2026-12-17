@@ -1,0 +1,1982 @@
+[
+ {
+  "n": 6,
+  "m": 3,
+  "R": 3,
+  "seed": 1,
+  "lb": 14,
+  "lpt": 14,
+  "gros": 23,
+  "desc_lpt": {
+   "cmax": 14,
+   "appels": 1,
+   "t": 3.9439077377319336,
+   "nvar_max": 144
+  },
+  "dicho_lpt": {
+   "cmax": 14,
+   "appels": 1,
+   "t": 3.653029203414917,
+   "nvar_max": 144
+  },
+  "desc_gros": {
+   "cmax": 14,
+   "appels": 1,
+   "t": 10.202563047409058,
+   "nvar_max": 306
+  },
+  "dicho_gros": {
+   "cmax": 14,
+   "appels": 1,
+   "t": 11.321916580200195,
+   "nvar_max": 306
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 3,
+  "seed": 2,
+  "lb": 15,
+  "lpt": 17,
+  "gros": 24,
+  "desc_lpt": {
+   "cmax": 17,
+   "appels": 2,
+   "t": 10.81910514831543,
+   "nvar_max": 195
+  },
+  "dicho_lpt": {
+   "cmax": 17,
+   "appels": 2,
+   "t": 10.390665292739868,
+   "nvar_max": 195
+  },
+  "desc_gros": {
+   "cmax": 17,
+   "appels": 2,
+   "t": 15.817466259002686,
+   "nvar_max": 321
+  },
+  "dicho_gros": {
+   "cmax": 17,
+   "appels": 2,
+   "t": 16.62339687347412,
+   "nvar_max": 321
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 3,
+  "seed": 3,
+  "lb": 13,
+  "lpt": 14,
+  "gros": 21,
+  "desc_lpt": {
+   "cmax": 14,
+   "appels": 2,
+   "t": 7.591649055480957,
+   "nvar_max": 153
+  },
+  "dicho_lpt": {
+   "cmax": 14,
+   "appels": 2,
+   "t": 7.724964618682861,
+   "nvar_max": 153
+  },
+  "desc_gros": {
+   "cmax": 14,
+   "appels": 2,
+   "t": 13.382721185684204,
+   "nvar_max": 279
+  },
+  "dicho_gros": {
+   "cmax": 14,
+   "appels": 2,
+   "t": 12.366972923278809,
+   "nvar_max": 279
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 3,
+  "seed": 4,
+  "lb": 11,
+  "lpt": 11,
+  "gros": 18,
+  "desc_lpt": {
+   "cmax": 11,
+   "appels": 1,
+   "t": 2.571549415588379,
+   "nvar_max": 117
+  },
+  "dicho_lpt": {
+   "cmax": 11,
+   "appels": 1,
+   "t": 2.6124215126037598,
+   "nvar_max": 117
+  },
+  "desc_gros": {
+   "cmax": 11,
+   "appels": 1,
+   "t": 7.150075674057007,
+   "nvar_max": 243
+  },
+  "dicho_gros": {
+   "cmax": 11,
+   "appels": 1,
+   "t": 7.425595760345459,
+   "nvar_max": 243
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 3,
+  "seed": 5,
+  "lb": 17,
+  "lpt": 17,
+  "gros": 26,
+  "desc_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 5.233601331710815,
+   "nvar_max": 174
+  },
+  "dicho_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 5.066193103790283,
+   "nvar_max": 174
+  },
+  "desc_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 12.956221342086792,
+   "nvar_max": 336
+  },
+  "dicho_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 13.063762664794922,
+   "nvar_max": 336
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 3,
+  "seed": 1,
+  "lb": 20,
+  "lpt": 21,
+  "gros": 29,
+  "desc_lpt": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 25.180661916732788,
+   "nvar_max": 354
+  },
+  "dicho_lpt": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 24.991769552230835,
+   "nvar_max": 354
+  },
+  "desc_gros": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 34.417070627212524,
+   "nvar_max": 546
+  },
+  "dicho_gros": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 31.26209592819214,
+   "nvar_max": 546
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 3,
+  "seed": 2,
+  "lb": 19,
+  "lpt": 21,
+  "gros": 28,
+  "desc_lpt": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 24.664793014526367,
+   "nvar_max": 357
+  },
+  "dicho_lpt": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 23.506978034973145,
+   "nvar_max": 357
+  },
+  "desc_gros": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 32.07630920410156,
+   "nvar_max": 525
+  },
+  "dicho_gros": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 36.32351469993591,
+   "nvar_max": 525
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 3,
+  "seed": 3,
+  "lb": 17,
+  "lpt": 18,
+  "gros": 26,
+  "desc_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 4.508755445480347,
+   "nvar_max": 303
+  },
+  "dicho_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 9.77116084098816,
+   "nvar_max": 303
+  },
+  "desc_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 17.979514360427856,
+   "nvar_max": 495
+  },
+  "dicho_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 15.35912799835205,
+   "nvar_max": 495
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 3,
+  "seed": 4,
+  "lb": 17,
+  "lpt": 18,
+  "gros": 26,
+  "desc_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 10.446718215942383,
+   "nvar_max": 306
+  },
+  "dicho_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 10.082005500793457,
+   "nvar_max": 306
+  },
+  "desc_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 19.910735845565796,
+   "nvar_max": 498
+  },
+  "dicho_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 19.957218885421753,
+   "nvar_max": 498
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 3,
+  "seed": 5,
+  "lb": 20,
+  "lpt": 23,
+  "gros": 29,
+  "desc_lpt": {
+   "cmax": 23,
+   "appels": 2,
+   "t": 30.129723072052002,
+   "nvar_max": 396
+  },
+  "dicho_lpt": {
+   "cmax": 23,
+   "appels": 3,
+   "t": 41.65662145614624,
+   "nvar_max": 396
+  },
+  "desc_gros": {
+   "cmax": 23,
+   "appels": 2,
+   "t": 31.263569355010986,
+   "nvar_max": 540
+  },
+  "dicho_gros": {
+   "cmax": 23,
+   "appels": 3,
+   "t": 35.81566095352173,
+   "nvar_max": 540
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 3,
+  "seed": 1,
+  "lb": 22,
+  "lpt": 23,
+  "gros": 31,
+  "desc_lpt": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 23.270456552505493,
+   "nvar_max": 525
+  },
+  "dicho_lpt": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 22.848847150802612,
+   "nvar_max": 525
+  },
+  "desc_gros": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 37.388631105422974,
+   "nvar_max": 765
+  },
+  "dicho_gros": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 37.74471735954285,
+   "nvar_max": 765
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 3,
+  "seed": 2,
+  "lb": 25,
+  "lpt": 25,
+  "gros": 34,
+  "desc_lpt": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 23.25425386428833,
+   "nvar_max": 561
+  },
+  "dicho_lpt": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 20.02207899093628,
+   "nvar_max": 561
+  },
+  "desc_gros": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 31.428662300109863,
+   "nvar_max": 831
+  },
+  "dicho_gros": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 34.05698013305664,
+   "nvar_max": 831
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 3,
+  "seed": 3,
+  "lb": 21,
+  "lpt": 22,
+  "gros": 30,
+  "desc_lpt": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 21.35158348083496,
+   "nvar_max": 501
+  },
+  "dicho_lpt": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 21.465717315673828,
+   "nvar_max": 501
+  },
+  "desc_gros": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 34.64675688743591,
+   "nvar_max": 741
+  },
+  "dicho_gros": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 39.3756103515625,
+   "nvar_max": 741
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 3,
+  "seed": 4,
+  "lb": 21,
+  "lpt": 23,
+  "gros": 30,
+  "desc_lpt": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 16.874504327774048,
+   "nvar_max": 531
+  },
+  "dicho_lpt": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 20.271288633346558,
+   "nvar_max": 531
+  },
+  "desc_gros": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 26.3967547416687,
+   "nvar_max": 741
+  },
+  "dicho_gros": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 26.242717266082764,
+   "nvar_max": 741
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 3,
+  "seed": 5,
+  "lb": 26,
+  "lpt": 27,
+  "gros": 35,
+  "desc_lpt": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 31.48119831085205,
+   "nvar_max": 609
+  },
+  "dicho_lpt": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 30.940973043441772,
+   "nvar_max": 609
+  },
+  "desc_gros": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 53.089852809906006,
+   "nvar_max": 849
+  },
+  "dicho_gros": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 37.92982506752014,
+   "nvar_max": 849
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 3,
+  "seed": 1,
+  "lb": 27,
+  "lpt": 28,
+  "gros": 36,
+  "desc_lpt": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 32.53439140319824,
+   "nvar_max": 801
+  },
+  "dicho_lpt": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 29.021656036376953,
+   "nvar_max": 801
+  },
+  "desc_gros": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 54.75801157951355,
+   "nvar_max": 1089
+  },
+  "dicho_gros": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 53.88479423522949,
+   "nvar_max": 1089
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 3,
+  "seed": 2,
+  "lb": 29,
+  "lpt": 29,
+  "gros": 38,
+  "desc_lpt": {
+   "cmax": 29,
+   "appels": 1,
+   "t": 53.76914930343628,
+   "nvar_max": 825
+  },
+  "dicho_lpt": {
+   "cmax": 29,
+   "appels": 1,
+   "t": 36.26565861701965,
+   "nvar_max": 825
+  },
+  "desc_gros": {
+   "cmax": 29,
+   "appels": 1,
+   "t": 52.64059901237488,
+   "nvar_max": 1149
+  },
+  "dicho_gros": {
+   "cmax": 29,
+   "appels": 1,
+   "t": 56.78275775909424,
+   "nvar_max": 1149
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 3,
+  "seed": 3,
+  "lb": 27,
+  "lpt": 28,
+  "gros": 36,
+  "desc_lpt": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 33.89836573600769,
+   "nvar_max": 807
+  },
+  "dicho_lpt": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 35.25356864929199,
+   "nvar_max": 807
+  },
+  "desc_gros": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 50.84717559814453,
+   "nvar_max": 1095
+  },
+  "dicho_gros": {
+   "cmax": 27,
+   "appels": 1,
+   "t": 48.84115266799927,
+   "nvar_max": 1095
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 3,
+  "seed": 4,
+  "lb": 26,
+  "lpt": 26,
+  "gros": 35,
+  "desc_lpt": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 40.86629939079285,
+   "nvar_max": 744
+  },
+  "dicho_lpt": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 33.60090613365173,
+   "nvar_max": 744
+  },
+  "desc_gros": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 43.61678600311279,
+   "nvar_max": 1068
+  },
+  "dicho_gros": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 47.06226682662964,
+   "nvar_max": 1068
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 3,
+  "seed": 5,
+  "lb": 31,
+  "lpt": 32,
+  "gros": 40,
+  "desc_lpt": {
+   "cmax": 32,
+   "appels": 2,
+   "t": 85.50834703445435,
+   "nvar_max": 915
+  },
+  "dicho_lpt": {
+   "cmax": 32,
+   "appels": 2,
+   "t": 78.42399978637695,
+   "nvar_max": 915
+  },
+  "desc_gros": {
+   "cmax": 31,
+   "appels": 1,
+   "t": 63.01785230636597,
+   "nvar_max": 1203
+  },
+  "dicho_gros": {
+   "cmax": 31,
+   "appels": 1,
+   "t": 65.13241457939148,
+   "nvar_max": 1203
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 6,
+  "seed": 1,
+  "lb": 12,
+  "lpt": 12,
+  "gros": 20,
+  "desc_lpt": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 2.372169256210327,
+   "nvar_max": 126
+  },
+  "dicho_lpt": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 2.763798713684082,
+   "nvar_max": 126
+  },
+  "desc_gros": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 6.1427412033081055,
+   "nvar_max": 270
+  },
+  "dicho_gros": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 5.967016220092773,
+   "nvar_max": 270
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 6,
+  "seed": 2,
+  "lb": 13,
+  "lpt": 15,
+  "gros": 21,
+  "desc_lpt": {
+   "cmax": 15,
+   "appels": 2,
+   "t": 6.301135778427124,
+   "nvar_max": 177
+  },
+  "dicho_lpt": {
+   "cmax": 15,
+   "appels": 2,
+   "t": 6.2158427238464355,
+   "nvar_max": 177
+  },
+  "desc_gros": {
+   "cmax": 15,
+   "appels": 2,
+   "t": 9.961084365844727,
+   "nvar_max": 285
+  },
+  "dicho_gros": {
+   "cmax": 15,
+   "appels": 2,
+   "t": 9.546948671340942,
+   "nvar_max": 285
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 6,
+  "seed": 3,
+  "lb": 12,
+  "lpt": 12,
+  "gros": 19,
+  "desc_lpt": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 2.2443959712982178,
+   "nvar_max": 132
+  },
+  "dicho_lpt": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 2.335554599761963,
+   "nvar_max": 132
+  },
+  "desc_gros": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 5.467390298843384,
+   "nvar_max": 258
+  },
+  "dicho_gros": {
+   "cmax": 12,
+   "appels": 1,
+   "t": 5.509862899780273,
+   "nvar_max": 258
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 6,
+  "seed": 4,
+  "lb": 10,
+  "lpt": 10,
+  "gros": 16,
+  "desc_lpt": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 1.7548072338104248,
+   "nvar_max": 114
+  },
+  "dicho_lpt": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 1.7698800563812256,
+   "nvar_max": 114
+  },
+  "desc_gros": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 4.948456525802612,
+   "nvar_max": 222
+  },
+  "dicho_gros": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 4.311791181564331,
+   "nvar_max": 222
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 6,
+  "seed": 5,
+  "lb": 15,
+  "lpt": 15,
+  "gros": 23,
+  "desc_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 2.831136465072632,
+   "nvar_max": 153
+  },
+  "dicho_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 2.9105007648468018,
+   "nvar_max": 153
+  },
+  "desc_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 7.096113443374634,
+   "nvar_max": 297
+  },
+  "dicho_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 7.18282413482666,
+   "nvar_max": 297
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 6,
+  "seed": 1,
+  "lb": 17,
+  "lpt": 19,
+  "gros": 25,
+  "desc_lpt": {
+   "cmax": 18,
+   "appels": 2,
+   "t": 16.392107725143433,
+   "nvar_max": 327
+  },
+  "dicho_lpt": {
+   "cmax": 18,
+   "appels": 2,
+   "t": 16.111403703689575,
+   "nvar_max": 327
+  },
+  "desc_gros": {
+   "cmax": 18,
+   "appels": 2,
+   "t": 21.45328688621521,
+   "nvar_max": 471
+  },
+  "dicho_gros": {
+   "cmax": 18,
+   "appels": 2,
+   "t": 22.45806336402893,
+   "nvar_max": 471
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 6,
+  "seed": 2,
+  "lb": 17,
+  "lpt": 18,
+  "gros": 25,
+  "desc_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 6.962693691253662,
+   "nvar_max": 309
+  },
+  "dicho_lpt": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 6.95287013053894,
+   "nvar_max": 309
+  },
+  "desc_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 14.348361730575562,
+   "nvar_max": 477
+  },
+  "dicho_gros": {
+   "cmax": 17,
+   "appels": 1,
+   "t": 14.413796663284302,
+   "nvar_max": 477
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 6,
+  "seed": 3,
+  "lb": 15,
+  "lpt": 16,
+  "gros": 23,
+  "desc_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 6.717433214187622,
+   "nvar_max": 276
+  },
+  "dicho_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 7.379904270172119,
+   "nvar_max": 276
+  },
+  "desc_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 13.689369916915894,
+   "nvar_max": 444
+  },
+  "dicho_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 13.209361791610718,
+   "nvar_max": 444
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 6,
+  "seed": 4,
+  "lb": 15,
+  "lpt": 16,
+  "gros": 23,
+  "desc_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 6.006582498550415,
+   "nvar_max": 276
+  },
+  "dicho_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 5.7254955768585205,
+   "nvar_max": 276
+  },
+  "desc_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 15.188868761062622,
+   "nvar_max": 444
+  },
+  "dicho_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 12.657962083816528,
+   "nvar_max": 444
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 6,
+  "seed": 5,
+  "lb": 18,
+  "lpt": 21,
+  "gros": 26,
+  "desc_lpt": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 19.78437089920044,
+   "nvar_max": 366
+  },
+  "dicho_lpt": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 19.684109687805176,
+   "nvar_max": 366
+  },
+  "desc_gros": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 23.052345752716064,
+   "nvar_max": 486
+  },
+  "dicho_gros": {
+   "cmax": 20,
+   "appels": 2,
+   "t": 24.761791229248047,
+   "nvar_max": 486
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 6,
+  "seed": 1,
+  "lb": 19,
+  "lpt": 20,
+  "gros": 27,
+  "desc_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 12.329352617263794,
+   "nvar_max": 459
+  },
+  "dicho_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 14.919282674789429,
+   "nvar_max": 459
+  },
+  "desc_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 23.340027809143066,
+   "nvar_max": 669
+  },
+  "dicho_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 25.592442274093628,
+   "nvar_max": 669
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 6,
+  "seed": 2,
+  "lb": 21,
+  "lpt": 22,
+  "gros": 29,
+  "desc_lpt": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 15.472851514816284,
+   "nvar_max": 501
+  },
+  "dicho_lpt": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 14.715297937393188,
+   "nvar_max": 501
+  },
+  "desc_gros": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 28.01379942893982,
+   "nvar_max": 711
+  },
+  "dicho_gros": {
+   "cmax": 21,
+   "appels": 1,
+   "t": 24.84856367111206,
+   "nvar_max": 711
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 6,
+  "seed": 3,
+  "lb": 18,
+  "lpt": 18,
+  "gros": 26,
+  "desc_lpt": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 12.514571905136108,
+   "nvar_max": 408
+  },
+  "dicho_lpt": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 10.930310487747192,
+   "nvar_max": 408
+  },
+  "desc_gros": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 24.70241069793701,
+   "nvar_max": 648
+  },
+  "dicho_gros": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 20.412601232528687,
+   "nvar_max": 648
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 6,
+  "seed": 4,
+  "lb": 19,
+  "lpt": 20,
+  "gros": 27,
+  "desc_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 12.765185117721558,
+   "nvar_max": 462
+  },
+  "dicho_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 13.643051385879517,
+   "nvar_max": 462
+  },
+  "desc_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 22.658875942230225,
+   "nvar_max": 672
+  },
+  "dicho_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 21.7195885181427,
+   "nvar_max": 672
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 6,
+  "seed": 5,
+  "lb": 23,
+  "lpt": 25,
+  "gros": 31,
+  "desc_lpt": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 20.04794192314148,
+   "nvar_max": 573
+  },
+  "dicho_lpt": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 18.507091760635376,
+   "nvar_max": 573
+  },
+  "desc_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 29.455015897750854,
+   "nvar_max": 753
+  },
+  "dicho_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 29.326335906982422,
+   "nvar_max": 753
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 6,
+  "seed": 1,
+  "lb": 24,
+  "lpt": 24,
+  "gros": 32,
+  "desc_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 25.88948082923889,
+   "nvar_max": 687
+  },
+  "dicho_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 24.390457153320312,
+   "nvar_max": 687
+  },
+  "desc_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 41.977298736572266,
+   "nvar_max": 975
+  },
+  "dicho_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 46.75470805168152,
+   "nvar_max": 975
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 6,
+  "seed": 2,
+  "lb": 25,
+  "lpt": 25,
+  "gros": 33,
+  "desc_lpt": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 27.65361261367798,
+   "nvar_max": 714
+  },
+  "dicho_lpt": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 28.43207287788391,
+   "nvar_max": 714
+  },
+  "desc_gros": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 40.99593377113342,
+   "nvar_max": 1002
+  },
+  "dicho_gros": {
+   "cmax": 25,
+   "appels": 1,
+   "t": 41.894861459732056,
+   "nvar_max": 1002
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 6,
+  "seed": 3,
+  "lb": 23,
+  "lpt": 24,
+  "gros": 31,
+  "desc_lpt": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 24.10193681716919,
+   "nvar_max": 696
+  },
+  "dicho_lpt": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 27.961434841156006,
+   "nvar_max": 696
+  },
+  "desc_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 43.619245290756226,
+   "nvar_max": 948
+  },
+  "dicho_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 35.386096477508545,
+   "nvar_max": 948
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 6,
+  "seed": 4,
+  "lb": 23,
+  "lpt": 23,
+  "gros": 31,
+  "desc_lpt": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 23.236314296722412,
+   "nvar_max": 663
+  },
+  "dicho_lpt": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 22.149505138397217,
+   "nvar_max": 663
+  },
+  "desc_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 39.258814334869385,
+   "nvar_max": 951
+  },
+  "dicho_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 38.045647382736206,
+   "nvar_max": 951
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 6,
+  "seed": 5,
+  "lb": 27,
+  "lpt": 28,
+  "gros": 35,
+  "desc_lpt": {
+   "cmax": 28,
+   "appels": 2,
+   "t": 69.76823139190674,
+   "nvar_max": 801
+  },
+  "dicho_lpt": {
+   "cmax": 28,
+   "appels": 2,
+   "t": 53.29229998588562,
+   "nvar_max": 801
+  },
+  "desc_gros": {
+   "cmax": 28,
+   "appels": 2,
+   "t": 38.35901141166687,
+   "nvar_max": 1053
+  },
+  "dicho_gros": {
+   "cmax": 28,
+   "appels": 2,
+   "t": 35.908127784729004,
+   "nvar_max": 1053
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 10,
+  "seed": 1,
+  "lb": 13,
+  "lpt": 13,
+  "gros": 21,
+  "desc_lpt": {
+   "cmax": 13,
+   "appels": 1,
+   "t": 3.1637485027313232,
+   "nvar_max": 141
+  },
+  "dicho_lpt": {
+   "cmax": 13,
+   "appels": 1,
+   "t": 2.6434223651885986,
+   "nvar_max": 141
+  },
+  "desc_gros": {
+   "cmax": 13,
+   "appels": 1,
+   "t": 6.613949298858643,
+   "nvar_max": 285
+  },
+  "dicho_gros": {
+   "cmax": 13,
+   "appels": 1,
+   "t": 6.572973728179932,
+   "nvar_max": 285
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 10,
+  "seed": 2,
+  "lb": 14,
+  "lpt": 16,
+  "gros": 23,
+  "desc_lpt": {
+   "cmax": 16,
+   "appels": 2,
+   "t": 7.4315080642700195,
+   "nvar_max": 186
+  },
+  "dicho_lpt": {
+   "cmax": 16,
+   "appels": 2,
+   "t": 7.126377820968628,
+   "nvar_max": 186
+  },
+  "desc_gros": {
+   "cmax": 16,
+   "appels": 2,
+   "t": 10.530645608901978,
+   "nvar_max": 312
+  },
+  "dicho_gros": {
+   "cmax": 16,
+   "appels": 2,
+   "t": 11.595088243484497,
+   "nvar_max": 312
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 10,
+  "seed": 3,
+  "lb": 12,
+  "lpt": 13,
+  "gros": 19,
+  "desc_lpt": {
+   "cmax": 13,
+   "appels": 2,
+   "t": 5.087889194488525,
+   "nvar_max": 147
+  },
+  "dicho_lpt": {
+   "cmax": 13,
+   "appels": 2,
+   "t": 5.493273973464966,
+   "nvar_max": 147
+  },
+  "desc_gros": {
+   "cmax": 13,
+   "appels": 2,
+   "t": 8.33882999420166,
+   "nvar_max": 255
+  },
+  "dicho_gros": {
+   "cmax": 13,
+   "appels": 2,
+   "t": 8.946204662322998,
+   "nvar_max": 255
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 10,
+  "seed": 4,
+  "lb": 10,
+  "lpt": 10,
+  "gros": 16,
+  "desc_lpt": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 2.5145416259765625,
+   "nvar_max": 114
+  },
+  "dicho_lpt": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 1.9411911964416504,
+   "nvar_max": 114
+  },
+  "desc_gros": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 4.1484246253967285,
+   "nvar_max": 222
+  },
+  "dicho_gros": {
+   "cmax": 10,
+   "appels": 1,
+   "t": 4.189323902130127,
+   "nvar_max": 222
+  }
+ },
+ {
+  "n": 6,
+  "m": 3,
+  "R": 10,
+  "seed": 5,
+  "lb": 16,
+  "lpt": 16,
+  "gros": 25,
+  "desc_lpt": {
+   "cmax": 16,
+   "appels": 1,
+   "t": 3.061893939971924,
+   "nvar_max": 162
+  },
+  "dicho_lpt": {
+   "cmax": 16,
+   "appels": 1,
+   "t": 3.252911329269409,
+   "nvar_max": 162
+  },
+  "desc_gros": {
+   "cmax": 16,
+   "appels": 1,
+   "t": 8.546164751052856,
+   "nvar_max": 324
+  },
+  "dicho_gros": {
+   "cmax": 16,
+   "appels": 1,
+   "t": 8.9569730758667,
+   "nvar_max": 324
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 10,
+  "seed": 1,
+  "lb": 18,
+  "lpt": 19,
+  "gros": 26,
+  "desc_lpt": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 8.772454977035522,
+   "nvar_max": 324
+  },
+  "dicho_lpt": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 8.056679725646973,
+   "nvar_max": 324
+  },
+  "desc_gros": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 14.611591100692749,
+   "nvar_max": 492
+  },
+  "dicho_gros": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 15.582083225250244,
+   "nvar_max": 492
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 10,
+  "seed": 2,
+  "lb": 18,
+  "lpt": 19,
+  "gros": 27,
+  "desc_lpt": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 9.181699752807617,
+   "nvar_max": 324
+  },
+  "dicho_lpt": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 8.697500467300415,
+   "nvar_max": 324
+  },
+  "desc_gros": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 15.12574315071106,
+   "nvar_max": 516
+  },
+  "dicho_gros": {
+   "cmax": 18,
+   "appels": 1,
+   "t": 16.6062490940094,
+   "nvar_max": 516
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 10,
+  "seed": 3,
+  "lb": 15,
+  "lpt": 16,
+  "gros": 23,
+  "desc_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 6.411461591720581,
+   "nvar_max": 273
+  },
+  "dicho_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 6.2870705127716064,
+   "nvar_max": 273
+  },
+  "desc_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 11.852891206741333,
+   "nvar_max": 441
+  },
+  "dicho_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 12.760844469070435,
+   "nvar_max": 441
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 10,
+  "seed": 4,
+  "lb": 15,
+  "lpt": 16,
+  "gros": 23,
+  "desc_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 5.856564044952393,
+   "nvar_max": 276
+  },
+  "dicho_lpt": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 6.121818780899048,
+   "nvar_max": 276
+  },
+  "desc_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 12.804932594299316,
+   "nvar_max": 444
+  },
+  "dicho_gros": {
+   "cmax": 15,
+   "appels": 1,
+   "t": 11.917656660079956,
+   "nvar_max": 444
+  }
+ },
+ {
+  "n": 8,
+  "m": 3,
+  "R": 10,
+  "seed": 5,
+  "lb": 19,
+  "lpt": 22,
+  "gros": 28,
+  "desc_lpt": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 21.568009853363037,
+   "nvar_max": 384
+  },
+  "dicho_lpt": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 20.7993381023407,
+   "nvar_max": 384
+  },
+  "desc_gros": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 28.536616325378418,
+   "nvar_max": 528
+  },
+  "dicho_gros": {
+   "cmax": 21,
+   "appels": 2,
+   "t": 25.16533875465393,
+   "nvar_max": 528
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 10,
+  "seed": 1,
+  "lb": 19,
+  "lpt": 20,
+  "gros": 27,
+  "desc_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 13.633992671966553,
+   "nvar_max": 459
+  },
+  "dicho_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 14.511435270309448,
+   "nvar_max": 459
+  },
+  "desc_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 24.895393133163452,
+   "nvar_max": 669
+  },
+  "dicho_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 24.360002756118774,
+   "nvar_max": 669
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 10,
+  "seed": 2,
+  "lb": 22,
+  "lpt": 23,
+  "gros": 31,
+  "desc_lpt": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 16.491538763046265,
+   "nvar_max": 522
+  },
+  "dicho_lpt": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 16.385817527770996,
+   "nvar_max": 522
+  },
+  "desc_gros": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 24.869410276412964,
+   "nvar_max": 762
+  },
+  "dicho_gros": {
+   "cmax": 22,
+   "appels": 1,
+   "t": 25.452749729156494,
+   "nvar_max": 762
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 10,
+  "seed": 3,
+  "lb": 19,
+  "lpt": 19,
+  "gros": 27,
+  "desc_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 13.156786441802979,
+   "nvar_max": 435
+  },
+  "dicho_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 13.175262689590454,
+   "nvar_max": 435
+  },
+  "desc_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 23.74155282974243,
+   "nvar_max": 675
+  },
+  "dicho_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 25.29233193397522,
+   "nvar_max": 675
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 10,
+  "seed": 4,
+  "lb": 19,
+  "lpt": 21,
+  "gros": 27,
+  "desc_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 14.177788972854614,
+   "nvar_max": 489
+  },
+  "dicho_lpt": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 13.615706443786621,
+   "nvar_max": 489
+  },
+  "desc_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 20.48898935317993,
+   "nvar_max": 669
+  },
+  "dicho_gros": {
+   "cmax": 19,
+   "appels": 1,
+   "t": 19.738242387771606,
+   "nvar_max": 669
+  }
+ },
+ {
+  "n": 10,
+  "m": 3,
+  "R": 10,
+  "seed": 5,
+  "lb": 24,
+  "lpt": 25,
+  "gros": 33,
+  "desc_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 21.13891339302063,
+   "nvar_max": 564
+  },
+  "dicho_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 19.43942952156067,
+   "nvar_max": 564
+  },
+  "desc_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 31.178850650787354,
+   "nvar_max": 804
+  },
+  "dicho_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 29.18278169631958,
+   "nvar_max": 804
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 10,
+  "seed": 1,
+  "lb": 24,
+  "lpt": 24,
+  "gros": 32,
+  "desc_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 19.420167207717896,
+   "nvar_max": 687
+  },
+  "dicho_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 12.923073530197144,
+   "nvar_max": 687
+  },
+  "desc_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 19.25041174888611,
+   "nvar_max": 975
+  },
+  "dicho_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 18.241230726242065,
+   "nvar_max": 975
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 10,
+  "seed": 2,
+  "lb": 26,
+  "lpt": 26,
+  "gros": 35,
+  "desc_lpt": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 27.517725706100464,
+   "nvar_max": 741
+  },
+  "dicho_lpt": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 25.56552219390869,
+   "nvar_max": 741
+  },
+  "desc_gros": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 28.088874101638794,
+   "nvar_max": 1065
+  },
+  "dicho_gros": {
+   "cmax": 26,
+   "appels": 1,
+   "t": 22.418402433395386,
+   "nvar_max": 1065
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 10,
+  "seed": 3,
+  "lb": 24,
+  "lpt": 25,
+  "gros": 33,
+  "desc_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 12.030311822891235,
+   "nvar_max": 726
+  },
+  "dicho_lpt": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 10.658276081085205,
+   "nvar_max": 726
+  },
+  "desc_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 13.658618927001953,
+   "nvar_max": 1014
+  },
+  "dicho_gros": {
+   "cmax": 24,
+   "appels": 1,
+   "t": 13.68363904953003,
+   "nvar_max": 1014
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 10,
+  "seed": 4,
+  "lb": 23,
+  "lpt": 23,
+  "gros": 31,
+  "desc_lpt": {
+   "cmax": 23,
+   "appels": 2,
+   "t": 26.656851768493652,
+   "nvar_max": 693
+  },
+  "dicho_lpt": {
+   "cmax": 23,
+   "appels": 2,
+   "t": 23.557533264160156,
+   "nvar_max": 693
+  },
+  "desc_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 18.98727798461914,
+   "nvar_max": 945
+  },
+  "dicho_gros": {
+   "cmax": 23,
+   "appels": 1,
+   "t": 18.00904679298401,
+   "nvar_max": 945
+  }
+ },
+ {
+  "n": 12,
+  "m": 3,
+  "R": 10,
+  "seed": 5,
+  "lb": 28,
+  "lpt": 30,
+  "gros": 37,
+  "desc_lpt": {
+   "cmax": 29,
+   "appels": 2,
+   "t": 26.63075089454651,
+   "nvar_max": 864
+  },
+  "dicho_lpt": {
+   "cmax": 29,
+   "appels": 2,
+   "t": 21.804298162460327,
+   "nvar_max": 864
+  },
+  "desc_gros": {
+   "cmax": 29,
+   "appels": 2,
+   "t": 20.454256534576416,
+   "nvar_max": 1116
+  },
+  "dicho_gros": {
+   "cmax": 29,
+   "appels": 2,
+   "t": 20.358518838882446,
+   "nvar_max": 1116
+  }
+ }
+]

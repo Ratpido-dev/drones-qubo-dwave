@@ -1,0 +1,6 @@
+dimod==0.12.23
+dwave-samplers
+pulp<3
+numpy
+scipy
+matplotlib

@@ -1,0 +1,624 @@
+{
+ "size": [
+  {
+   "n": 5,
+   "m": 2,
+   "x": 10,
+   "B": 42,
+   "slack_vars": 12,
+   "vars_slack": 22,
+   "quad_slack": 115,
+   "vars_unbal": 10,
+   "quad_unbal": 25,
+   "opt": 32.4,
+   "t_milp": 0.005
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "x": 24,
+   "B": 43,
+   "slack_vars": 18,
+   "vars_slack": 42,
+   "quad_slack": 297,
+   "vars_unbal": 24,
+   "quad_unbal": 108,
+   "opt": 48.6,
+   "t_milp": 0.007
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "x": 30,
+   "B": 56,
+   "slack_vars": 18,
+   "vars_slack": 48,
+   "quad_slack": 390,
+   "vars_unbal": 30,
+   "quad_unbal": 165,
+   "opt": 60.6,
+   "t_milp": 0.007
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "x": 48,
+   "B": 46,
+   "slack_vars": 24,
+   "vars_slack": 72,
+   "quad_slack": 684,
+   "vars_unbal": 48,
+   "quad_unbal": 336,
+   "opt": 69.1,
+   "t_milp": 0.01
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "x": 60,
+   "B": 52,
+   "slack_vars": 24,
+   "vars_slack": 84,
+   "quad_slack": 930,
+   "vars_unbal": 60,
+   "quad_unbal": 510,
+   "opt": 79.5,
+   "t_milp": 0.01
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "x": 100,
+   "B": 53,
+   "slack_vars": 30,
+   "vars_slack": 130,
+   "quad_slack": 1825,
+   "vars_unbal": 100,
+   "quad_unbal": 1150,
+   "opt": 85.3,
+   "t_milp": 0.013
+  }
+ ],
+ "penalty": [
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "slack",
+   "factor": 0.5,
+   "feas": 0.5,
+   "gap": 2.8,
+   "t": 0.13
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "slack",
+   "factor": 1,
+   "feas": 51.0,
+   "gap": 0.0,
+   "t": 0.13
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "slack",
+   "factor": 2,
+   "feas": 76.0,
+   "gap": 0.0,
+   "t": 0.13
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "slack",
+   "factor": 5,
+   "feas": 79.0,
+   "gap": 0.0,
+   "t": 0.13
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "slack",
+   "factor": 10,
+   "feas": 71.0,
+   "gap": 0.0,
+   "t": 0.13
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "unbal",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.05
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "unbal",
+   "factor": 1,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.05
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "unbal",
+   "factor": 2,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.05
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "unbal",
+   "factor": 5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.05
+  },
+  {
+   "n": 5,
+   "m": 2,
+   "mode": "unbal",
+   "factor": 10,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.05
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "slack",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.25
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "slack",
+   "factor": 1,
+   "feas": 6.0,
+   "gap": 0.0,
+   "t": 0.25
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "slack",
+   "factor": 2,
+   "feas": 28.0,
+   "gap": 0.0,
+   "t": 0.25
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "slack",
+   "factor": 5,
+   "feas": 30.0,
+   "gap": 0.0,
+   "t": 0.25
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "slack",
+   "factor": 10,
+   "feas": 25.5,
+   "gap": 0.0,
+   "t": 0.25
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.1
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 1,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.1
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 2,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.1
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.1
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 10,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.1
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "slack",
+   "factor": 0.5,
+   "feas": 0.5,
+   "gap": 0.0,
+   "t": 0.27
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "slack",
+   "factor": 1,
+   "feas": 21.0,
+   "gap": 0.0,
+   "t": 0.27
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "slack",
+   "factor": 2,
+   "feas": 20.0,
+   "gap": 0.0,
+   "t": 0.28
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "slack",
+   "factor": 5,
+   "feas": 14.5,
+   "gap": 0.0,
+   "t": 0.27
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "slack",
+   "factor": 10,
+   "feas": 15.5,
+   "gap": 0.0,
+   "t": 0.26
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.12
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 1,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.13
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 2,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.12
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.12
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "mode": "unbal",
+   "factor": 10,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.12
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "slack",
+   "factor": 0.5,
+   "feas": 0.5,
+   "gap": 0.0,
+   "t": 0.42
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "slack",
+   "factor": 1,
+   "feas": 19.5,
+   "gap": 0.0,
+   "t": 0.42
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "slack",
+   "factor": 2,
+   "feas": 21.0,
+   "gap": 0.0,
+   "t": 0.41
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "slack",
+   "factor": 5,
+   "feas": 11.5,
+   "gap": 0.0,
+   "t": 0.41
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "slack",
+   "factor": 10,
+   "feas": 11.0,
+   "gap": 0.7,
+   "t": 0.41
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.2
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 1,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.2
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 2,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.19
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 5,
+   "feas": 0.5,
+   "gap": 0.0,
+   "t": 0.2
+  },
+  {
+   "n": 12,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 10,
+   "feas": 0.5,
+   "gap": 0.0,
+   "t": 0.19
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "slack",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.53
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "slack",
+   "factor": 1,
+   "feas": 27.0,
+   "gap": 1.9,
+   "t": 0.51
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "slack",
+   "factor": 2,
+   "feas": 29.0,
+   "gap": 2.9,
+   "t": 0.52
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "slack",
+   "factor": 5,
+   "feas": 14.5,
+   "gap": 5.7,
+   "t": 0.6
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "slack",
+   "factor": 10,
+   "feas": 19.0,
+   "gap": 2.8,
+   "t": 0.59
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.31
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 1,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.32
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 2,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.31
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.3
+  },
+  {
+   "n": 15,
+   "m": 4,
+   "mode": "unbal",
+   "factor": 10,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.3
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "slack",
+   "factor": 0.5,
+   "feas": 10.5,
+   "gap": 0.0,
+   "t": 1.04
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "slack",
+   "factor": 1,
+   "feas": 15.5,
+   "gap": 2.1,
+   "t": 1.06
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "slack",
+   "factor": 2,
+   "feas": 11.5,
+   "gap": 10.1,
+   "t": 1.06
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "slack",
+   "factor": 5,
+   "feas": 5.5,
+   "gap": 18.8,
+   "t": 1.08
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "slack",
+   "factor": 10,
+   "feas": 3.0,
+   "gap": 13.7,
+   "t": 1.09
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "unbal",
+   "factor": 0.5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.53
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "unbal",
+   "factor": 1,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.53
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "unbal",
+   "factor": 2,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.51
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "unbal",
+   "factor": 5,
+   "feas": 0.0,
+   "gap": null,
+   "t": 0.52
+  },
+  {
+   "n": 20,
+   "m": 5,
+   "mode": "unbal",
+   "factor": 10,
+   "feas": 0.5,
+   "gap": 1.4,
+   "t": 0.52
+  }
+ ]
+}
